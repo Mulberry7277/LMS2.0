@@ -1,0 +1,45 @@
+# 依赖包
+node_modules/
+python_env/
+venv/
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 构建文件
+dist/
+build/
+
+# 日志文件
+logs/
+*.log
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 数据库文件
+data/
+*.db
+
+# 测试文件
+__pycache__/
+*.pyc
+
+# 临时文件
+*.tmp
+*.temp
+
+# 文档
+*.md
+*.rst
+
+.venv/
